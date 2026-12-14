@@ -75,14 +75,6 @@ jobs:
           plugin_lines_delay: 30
           plugin_lines_repositories_limit: 4
           
-          # LastFM Music Plugin
-          plugin_music: yes
-          plugin_music_provider: lastfm
-          plugin_music_mode: recent
-          plugin_music_limit: 4
-          plugin_music_user: FilipDomanski
-          plugin_music_token: ${{ secrets.LASTFM_TOKEN }}
-          
           # Configuration
           config_timezone: Europe/London
           config_display: large
